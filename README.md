@@ -1,70 +1,135 @@
-# Getting Started with Create React App
+# State and Props Lab
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Deskripsi
+Project ini merupakan latihan React untuk memahami konsep:
 
-## Available Scripts
+- State dengan useState
+- Props
+- Passing props antar komponen
+- Lifting State Up
 
-In the project directory, you can run:
+Project dibuat menggunakan React.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Fitur
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 1. Counter dengan State
+Counter dapat:
 
-### `npm test`
+- Increment (+)
+- Decrement (-)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Menggunakan:
 
-### `npm run build`
+```javascript
+useState()
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 2. Greeting dengan Props
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Menampilkan greeting berdasarkan props.
 
-### `npm run eject`
+Contoh:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```javascript
+<Greeting name="Alice" />
+<Greeting name="Bob" />
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Output:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```text
+Hello, Alice!
+Hello, Bob!
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+### 3. State sebagai Props
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Counter menerima props:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```javascript
+label="My Counter"
+```
 
-### Code Splitting
+Output:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```text
+My Counter: 0
+```
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### 4. Lifting State Up
 
-### Making a Progressive Web App
+Nilai counter dibagikan ke komponen Display melalui parent component.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Output:
 
-### Advanced Configuration
+```text
+The counter value is: 0
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## Struktur File
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```text
+src/
+├── App.js
+├── Counter.js
+├── Greeting.js
+├── Display.js
+└── index.js
+```
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## Cara Menjalankan Project
+
+Install dependency:
+
+```bash
+npm install
+```
+
+Menjalankan project:
+
+```bash
+npm start
+```
+
+Buka browser:
+
+```text
+http://localhost:3000
+```
+
+---
+
+## Hasil Validasi
+
+- Counter naik/turun ✔
+- Props bekerja ✔
+- State bekerja ✔
+- Lifting State Up berjalan ✔
+- UI update otomatis ✔
+
+---
+
+## Teknologi
+
+- React
+- JavaScript
+- Node.js
+- Create React App
+
+---
+
+## Author
+
+Yuna

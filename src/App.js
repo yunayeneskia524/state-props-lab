@@ -1,23 +1,28 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from 'react';
+
+import Counter from './Counter';
+import Greeting from './Greeting';
+import Display from './Display';
 
 function App() {
+
+  const [sharedCount, setSharedCount] = useState(0);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+
+      <h1>State and Props Lab</h1>
+
+      <Greeting name="Alice" />
+      <Greeting name="Bob" />
+
+      <Counter
+        label="My Counter"
+        onCountChange={setSharedCount}
+      />
+
+      <Display value={sharedCount} />
+
     </div>
   );
 }
